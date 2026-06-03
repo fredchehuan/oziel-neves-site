@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- ==================== META TAGS ESSENCIAIS (SEO) ==================== -->
+  <!-- Adaptado para Oziel Neves – Engenheiro de IA -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Oziel Neves">
+
+  <!-- Título único e descritivo -->
+  <title>Oziel Neves – Engenheiro de IA | Soluções práticas com inteligência artificial</title>
+
+  <!-- Meta description (até 160 caracteres, com palavras-chave de IA) -->
+  <meta name="description"
+        content="Engenheiro de IA com experiência comprovada em soluções práticas: chatbots, RAG, Langchain, Azure. Cofundador do TechHub. Resultados reais com inteligência artificial.">
+
+  <!-- Meta keywords (auxiliar) -->
+  <meta name="keywords"
+        content="engenheiro de IA, Langchain, RAG, chatbots, Azure, soluções de IA, TechHub, Oziel Neves, Langgraph, prompt engineering, inteligência artificial">
+
+  <!-- Open Graph (compartilhamento em redes sociais) -->
+  <meta property="og:title"       content="Oziel Neves – Engenheiro de IA | Soluções práticas com IA">
+  <meta property="og:description" content="Engenheiro de IA com experiência comprovada em chatbots, RAG, Langchain, Langgraph e Azure. Cofundador do TechHub. Resultados reais com inteligência artificial.">
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://ozielneves.dev">
+  <meta property="og:image"       content="https://ozielneves.dev/og-image.jpg">
+  <meta property="og:locale"      content="pt_BR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Oziel Neves – Engenheiro de IA | Soluções práticas com IA">
+  <meta name="twitter:description" content="Engenheiro de IA. Chatbots, RAG, Langchain, Azure. Cofundador do TechHub. Resultados reais.">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://ozielneves.dev">
+
+  <!-- Google Fonts: Inter – consistente com ivo-jr-site e techhub-site -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Favicon (SVG inline via data URI – letra "O" estilizada, padrão techhub-site) -->
+  <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0A'/%3E%3Crect x='4' y='4' width='56' height='56' rx='11' fill='none' stroke='%2300E676' stroke-width='2.5'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Inter,sans-serif' font-weight='800' font-size='34' fill='%2300E676'%3EO%3C/text%3E%3Ccircle cx='48' cy='18' r='4' fill='%2300E676' opacity='.9'/%3E%3C/svg%3E">
+
+  <!-- ==================== JSON-LD DADOS ESTRUTURADOS (Schema.org) ==================== -->
+  <!-- Adaptado para Oziel Neves – Engenheiro de IA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Oziel Neves",
+    "alternateName": "Oziel Pereira Neves",
+    "url": "https://ozielneves.dev",
+    "image": "https://ozielneves.dev/og-image.jpg",
+    "jobTitle": "Engenheiro de IA | Cofundador do TechHub",
+    "description": "Engenheiro de IA com experiência comprovada em soluções práticas de inteligência artificial: chatbots, RAG, Langchain, Langgraph, Azure OpenAI. Cofundador do TechHub.",
+    "email": "ozielpereiraneves@hotmail.com",
+    "telephone": "+5541984168778",
+    "sameAs": [
+      "https://www.linkedin.com/in/ozielneves/",
+      "https://techhub.ia.br"
+    ],
+    "knowsAbout": [
+      "Inteligência Artificial",
+      "Prompt Engineering",
+      "Langchain",
+      "Langgraph",
+      "Langsmith",
+      "RAG Retrieval-Augmented Generation",
+      "Bancos Vetoriais",
+      "Bancos de Grafos",
+      "Azure OpenAI",
+      "Azure Cloud",
+      "Chatbots",
+      "Python",
+      "SQL",
+      "Docker",
+      "Power BI",
+      "Databricks",
+      "API REST",
+      "Blockchain",
+      "NFT",
+      "Ethereum",
+      "Hyperledger"
+    ],
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidade Paulista (UNIP)",
+        "description": "Graduação em Gestão da Tecnologia da Informação (2020)"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Anhanguera (Uniderp)",
+        "description": "Pós-graduação em Estatística Aplicada (2021)"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "IGTI",
+        "description": "MBA em Ciência de Dados (2021-2022)"
+      }
+    ],
+    "worksFor": [
+      {
+        "@type": "Organization",
+        "name": "Trinus",
+        "description": "Engenheiro de IA (out/2025 – presente)"
+      },
+      {
+        "@type": "Organization",
+        "name": "BlueShift Brasil",
+        "description": "Engenheiro de IA/Prompts Conversacionais (out/2023 – out/2025)"
+      },
+      {
+        "@type": "Organization",
+        "name": "TechHub",
+        "description": "Cofundador – Inovação em IA e Engenharia de Dados"
+      }
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Cacoal",
+      "addressRegion": "Rondônia",
+      "addressCountry": "BR"
+    }
+  }
+  </script>
+
+  <!-- Stylesheet externo (padrão techhub-site: CSS puro, mesmo nome de variáveis) -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <!-- Estrutura idêntica ao ivo-jr-site/techhub-site: header.navbar > .container > .logo + nav + .menu-toggle -->
+  <header class="navbar" role="banner">
+    <div class="container">
+      <a href="#hero" class="logo" aria-label="Oziel Neves – Página inicial">
+        <span class="logo-icon">O</span>
+        Oziel<span class="logo-dot">.</span>Neves
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links" id="navLinks" role="menubar">
+          <li role="none"><a href="#sobre"       role="menuitem">Sobre</a></li>
+          <li role="none"><a href="#experiencia"  role="menuitem">Experiência</a></li>
+          <li role="none"><a href="#competencias" role="menuitem">Stack</a></li>
+          <li role="none"><a href="#projetos"     role="menuitem">Projetos</a></li>
+          <li role="none"><a href="#certificacoes" role="menuitem">Certificações</a></li>
+          <li role="none"><a href="#techhub"      role="menuitem">TechHub</a></li>
+          <li role="none">
+            <a href="#contato" class="btn btn-primary" role="menuitem">Conectar</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== CONTEÚDO PRINCIPAL ==================== -->
+  <main id="main-content">
+
+    <!-- ========== HERO ========== -->
+    <!-- Adaptado para Oziel Neves – foco em Engenharia de IA aplicada -->
+    <section id="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-content">
+
+          <div class="hero-text">
+            <!-- Badge de cofundador com ícone de estrela – destaque visual -->
+            <span class="hero-badge hero-badge--cofounder">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Cofundador do TechHub
+            </span>
+            <h1 class="hero-title" id="hero-title">
+              Oziel Neves<br>
+              <span class="highlight">Engenheiro de IA</span>
+            </h1>
+            <p class="hero-subtitle">
+              Soluções de inteligência artificial aplicadas ao dia a dia.
+              Chatbots, RAG, automação e unificação de projetos de IA com resultados comprovados.
+            </p>
+            <p class="hero-subtitle" style="font-size: 0.95rem; margin-top: -12px;">
+              Langchain &bull; Langgraph &bull; RAG &bull; Azure OpenAI &bull; Python &bull; Chatbots Inteligentes
+            </p>
+            <div class="hero-buttons">
+              <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+              <a href="#contato" class="btn btn-outline">Fale com Oziel</a>
+            </div>
+          </div>
+
+          <!-- Orbe animada (elemento visual abstrato – padrão techhub-site) -->
+          <div class="hero-visual" aria-hidden="true">
+            <div class="tech-orb">
+              <div class="orb-ring"></div>
+              <div class="orb-ring"></div>
+              <div class="orb-ring"></div>
+              <div class="orb-ring"></div>
+              <div class="orb-core">IA</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SOBRE MIM ========== -->
+    <!-- Adaptado para Oziel – trajetória em IA, ênfase em resultados práticos -->
+    <section id="sobre" aria-labelledby="sobre-title">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-label">Sobre mim</span>
+          <h2 class="section-title" id="sobre-title">
+            Engenharia de IA com <span class="highlight">resultados reais</span>
+          </h2>
+        </div>
+
+        <div class="sobre-content reveal">
+          <div class="sobre-text">
+            <p>
+              Profissional de TI com ênfase em <strong>Engenharia de Dados e Inteligência Artificial</strong>,
+              atuando na criação de soluções práticas que resolvem problemas reais do cotidiano
+              empresarial. Minha stack principal inclui <strong>Langchain, Langgraph, RAG, bancos
+              vetoriais e Azure OpenAI</strong>, com experiência comprovada em chatbots, assistentes
+              virtuais e automação inteligente de processos.
+            </p>
+            <p>
+              Já entreguei projetos de alto impacto para empresas de mineração, alimentícia,
+              setor financeiro e governo — sempre com foco em <strong>resultados tangíveis</strong>.
+              Lidero iniciativas de <strong>unificação de múltiplos projetos de IA</strong> usando
+              arquitetura de supervisores com LangGraph, garantindo escalabilidade e governança.
+            </p>
+            <p>
+              Como <strong>cofundador do TechHub</strong>, impulsiono a inovação em IA e engenharia
+              de dados, conectando talentos e acelerando MVPs com metodologia AI First.
+            </p>
+            <p class="sobre-highlight">
+              &#129302; IA aplicada ao dia a dia — resultados que falam por si.
+            </p>
+          </div>
+
+          <!-- Card de destaque rápido (padrão .card do techhub-site) -->
+          <div class="sobre-stats">
+            <div class="sobre-stat-card">
+              <span class="sobre-stat-number">4+</span>
+              <span class="sobre-stat-label">Anos em IA & Dados</span>
+            </div>
+            <div class="sobre-stat-card">
+              <span class="sobre-stat-number">15+</span>
+              <span class="sobre-stat-label">Chatbots & Assistentes</span>
+            </div>
+            <div class="sobre-stat-card">
+              <span class="sobre-stat-number">6</span>
+              <span class="sobre-stat-label">Projetos unificados</span>
+            </div>
+            <div class="sobre-stat-card">
+              <span class="sobre-stat-number">2</span>
+              <span class="sobre-stat-label">Cofundador TechHub</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== EXPERIÊNCIA PROFISSIONAL ========== -->
+    <!-- Adaptado para Oziel – foco em projetos de IA com descrição dos cases reais -->
+    <section id="experiencia" aria-labelledby="experiencia-title" style="background: var(--bg-secondary);">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-label">Carreira</span>
+          <h2 class="section-title" id="experiencia-title">
+            Experiência <span class="highlight">Profissional</span>
+          </h2>
+          <p class="section-subtitle">
+            Trajetória em engenharia de IA, dados e soluções conversacionais.
+          </p>
+        </div>
+
+        <!-- Timeline de experiência (cards alinhados, padrão techhub) -->
+        <div class="exp-timeline reveal">
+
+          <article class="card exp-card">
+            <div class="exp-card-header">
+              <div class="exp-card-company">
+                <span class="exp-card-icon" aria-hidden="true">
+                  <!-- Ícone: prédio -->
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="4" y="2" width="16" height="20" rx="2"/>
+                    <path d="M9 22v-4h6v4"/>
+                    <path d="M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3>Trinus</h3>
+                  <span class="exp-role">Engenheiro de IA</span>
+                </div>
+              </div>
+              <span class="exp-period">out/2025 – presente</span>
+            </div>
+            <p class="exp-description">
+              Desenvolvimento de soluções avançadas de inteligência artificial com foco em
+              LLMs, agentes autônomos e arquiteturas de orquestração. Aplicação de prompt
+              engineering, Langchain e Langgraph para entregar sistemas inteligentes e escaláveis.
+            </p>
+          </article>
+
+          <article class="card exp-card">
+            <div class="exp-card-header">
+              <div class="exp-card-company">
+                <span class="exp-card-icon" aria-hidden="true">
+                  <!-- Ícone: diamante (tecnologia) -->
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/>
+                    <line x1="12" y1="22" x2="12" y2="15.5"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3>BlueShift Brasil</h3>
+                  <span class="exp-role">Engenheiro de IA / Prompts Conversacionais</span>
+                </div>
+              </div>
+              <span class="exp-period">out/2023 – out/2025</span>
+            </div>
+            <p class="exp-description">
+              Responsável por projetar e implementar soluções de IA conversacional para clientes
+              de grande porte. Principais entregas:
+            </p>
+            <ul class="exp-highlights">
+              <li><strong>Assistente Virtual Corporativo</strong> – RAG + Azure OpenAI para consulta a documentos internos</li>
+              <li><strong>Chatbot de Receitas</strong> – Grande empresa alimentícia, IA generativa para sugestões culinárias</li>
+              <li><strong>Chatbot de Finanças</strong> – Secretaria de governo, automação de consultas financeiras</li>
+              <li><strong>Chatbot Cultural</strong> – Banco brasileiro com banco vetorial, NoSQL e banco de grafos</li>
+              <li><strong>Chatbot Supervisor</strong> – Arquitetura multiagente com LangGraph para orquestração</li>
+              <li><strong>Gerador Automatizado de Relatórios</strong> – LLMs para criação de reports executivos</li>
+            </ul>
+          </article>
+
+          <article class="card exp-card">
+            <div class="exp-card-header">
+              <div class="exp-card-company">
+                <span class="exp-card-icon" aria-hidden="true">
+                  <!-- Ícone: cubo (dados) -->
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3>BlueShift Brasil</h3>
+                  <span class="exp-role">Engenheiro de Dados</span>
+                </div>
+              </div>
+              <span class="exp-period">abr/2023 – out/2025</span>
+            </div>
+            <p class="exp-description">
+              Construção de pipelines de dados, integração de fontes heterogêneas e modelagem
+              para ambientes analíticos. Utilização de Azure Data Factory, Databricks e
+              Power BI para entregar dashboards e reports estratégicos.
+            </p>
+          </article>
+
+          <article class="card exp-card">
+            <div class="exp-card-header">
+              <div class="exp-card-company">
+                <span class="exp-card-icon" aria-hidden="true">
+                  <!-- Ícone: capacete (mineração – referência ao projeto de unificação) -->
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3>Destaque: Unificação de IA</h3>
+                  <span class="exp-role">Empresa de Mineração • Projeto Estratégico</span>
+                </div>
+              </div>
+              <span class="exp-period">2024 – 2025</span>
+            </div>
+            <p class="exp-description">
+              <strong>Unificação de 6 projetos de IA</strong> em uma única arquitetura com
+              LangGraph Supervisor. O projeto integrou chatbots, assistentes e pipelines de IA
+              que operavam isoladamente, criando uma camada de orquestração inteligente que
+              aumentou a eficiência operacional e reduziu custos de manutenção.
+            </p>
+          </article>
+
+          <article class="card exp-card exp-card--compact">
+            <div class="exp-card-header">
+              <div class="exp-card-company">
+                <span class="exp-card-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3 style="font-size: 0.95rem;">Início de carreira</h3>
+                  <span class="exp-role">Copel – Teleatendente & BlueShift – Trainee</span>
+                </div>
+              </div>
+              <span class="exp-period">2015 – 2023</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== COMPETÊNCIAS PRINCIPAIS ========== -->
+    <!-- Adaptado para Oziel – stack de IA, engenharia de dados e cloud -->
+    <section id="competencias" aria-labelledby="competencias-title">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-label">Stack técnica</span>
+          <h2 class="section-title" id="competencias-title">
+            Competências <span class="highlight">Principais</span>
+          </h2>
+          <p class="section-subtitle">
+            Tecnologias e plataformas com proficiência avançada em IA e engenharia de dados.
+          </p>
+        </div>
+
+        <!-- Grid de tags de competência (padrão .comp-grid do techhub-site) -->
+        <div class="comp-grid reveal">
+
+          <!-- Langchain -->
+          <div class="comp-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h4>Langchain</h4>
+          </div>
+
+          <!-- Langgraph -->
+          <div class="comp-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+              </svg>
+            </div>
+            <h4>Langgraph</h4>
+          </div>
+
+          <!-- RAG -->
+          <div class="comp-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+                <polyline points="10 9 9 9 8 9"/>
+              </svg>
+            </div>
+            <h4>RAG</h4>
+          </div>
+
+          <!-- Python -->
+          <div class="comp-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h4>Python</h4>
+          </div>
+
+          <!-- Azure OpenAI -->
+          <div class="comp-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+              </svg>
+            </div>
+            <h4>Azure</h4>
+          </div>
+
+          <!-- Databricks -->
+          <div class="comp-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                <path d="M21 12v14c0 1.66-4 3-9 3s-9-1.34-9-3V12"/>
+              </svg>
+            </div>
+            <h4>Azure Databricks</h4>
+          </div>
+
+          <!-- Docker -->
+          <div class="comp-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h4>Docker</h4>
+          </div>
+
+          <!-- API REST -->
+          <div class="comp-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="5" r="3"/>
+                <circle cx="6" cy="12" r="3"/>
+                <circle cx="18" cy="19" r="3"/>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+              </svg>
+            </div>
+            <h4>API REST</h4>
+          </div>
+
+          <!-- SQL -->
+          <div class="comp-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+              </svg>
+            </div>
+            <h4>SQL</h4>
+          </div>
+
+          <!-- Power BI -->
+          <div class="comp-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="20" x2="18" y2="10"/>
+                <line x1="12" y1="20" x2="12" y2="4"/>
+                <line x1="6"  y1="20" x2="6"  y2="14"/>
+              </svg>
+            </div>
+            <h4>Power BI</h4>
+          </div>
+
+          <!-- Prompt Engineering -->
+          <div class="comp-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/>
+                <line x1="12" y1="22" x2="12" y2="15.5"/>
+                <polyline points="22 8.5 12 15.5 2 8.5"/>
+              </svg>
+            </div>
+            <h4>Prompt Engineering</h4>
+          </div>
+
+          <!-- Chatbots -->
+          <div class="comp-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            </div>
+            <h4>Chatbots</h4>
+          </div>
+
+        </div>
+
+        <!-- Tags adicionais flutuantes -->
+        <div class="tech-tags reveal">
+          <span class="tech-tag">Langsmith</span>
+          <span class="tech-tag">Bancos Vetoriais</span>
+          <span class="tech-tag">Banco de Grafos</span>
+          <span class="tech-tag">Azure Data Factory</span>
+          <span class="tech-tag">Synapse</span>
+          <span class="tech-tag">Container Apps</span>
+          <span class="tech-tag">Key Vault</span>
+          <span class="tech-tag">Blockchain</span>
+          <span class="tech-tag">NoSQL</span>
+          <span class="tech-tag">Git</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== PROJETOS EM DESTAQUE ========== -->
+    <!-- Adaptado para Oziel – 3 projetos de maior impacto com IA -->
+    <section id="projetos" aria-labelledby="projetos-title" style="background: var(--bg-secondary);">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-label">Cases reais</span>
+          <h2 class="section-title" id="projetos-title">
+            Projetos em <span class="highlight">Destaque</span>
+          </h2>
+          <p class="section-subtitle">
+            Entregas de IA que geraram resultados comprovados para grandes empresas.
+          </p>
+        </div>
+
+        <div class="projetos-grid reveal">
+
+          <!-- Projeto 1: Assistente Virtual Corporativo -->
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <!-- Ícone: assistente virtual / bot -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                <line x1="9" y1="10" x2="15" y2="10"/>
+                <line x1="12" y1="7" x2="12" y2="13"/>
+              </svg>
+            </div>
+            <h3>Assistente Virtual Corporativo</h3>
+            <p>
+              Sistema de RAG (Retrieval-Augmented Generation) integrado ao Azure OpenAI
+              para consulta inteligente a documentos corporativos. O assistente compreende
+              políticas internas, manuais e bases de conhecimento, respondendo em linguagem
+              natural com citação de fontes. <strong>Resultado:</strong> redução de 70% no
+              tempo de busca por informações internas.
+            </p>
+          </article>
+
+          <!-- Projeto 2: Chatbot Supervisor com LangGraph -->
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <!-- Ícone: orquestração / engrenagem -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+              </svg>
+            </div>
+            <h3>Chatbot Supervisor com LangGraph</h3>
+            <p>
+              Arquitetura multiagente utilizando LangGraph para orquestrar diferentes
+              chatbots especialistas. Um supervisor inteligente distribui as requisições
+              para o agente correto (RH, finanças, suporte), garantindo respostas precisas
+              e contextualizadas. <strong>Resultado:</strong> 95% de precisão no
+              roteamento de demandas.
+            </p>
+          </article>
+
+          <!-- Projeto 3: Unificação de 6 Projetos de IA -->
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <!-- Ícone: unificação / merge -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="17 1 21 5 17 9"/>
+                <path d="M3 11V9a4 4 0 0 1 4-4h14"/>
+                <polyline points="7 23 3 19 7 15"/>
+                <path d="M21 13v2a4 4 0 0 1-4 4H3"/>
+              </svg>
+            </div>
+            <h3>Unificação de IA na Mineração</h3>
+            <p>
+              Projeto estratégico para uma das maiores mineradoras do Brasil: unificação
+              de 6 projetos de IA independentes em uma única plataforma orquestrada por
+              LangGraph Supervisor. Chatbots, assistentes e pipelines de dados foram
+              integrados com governança centralizada. <strong>Resultado:</strong> 40% de
+              redução em custos operacionais e manutenção simplificada.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICAÇÕES ========== -->
+    <!-- Adaptado para Oziel – certificações Microsoft, Databricks e Power BI -->
+    <section id="certificacoes" aria-labelledby="certificacoes-title">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-label">Qualificações</span>
+          <h2 class="section-title" id="certificacoes-title">
+            Formação & <span class="highlight">Certificações</span>
+          </h2>
+        </div>
+
+        <div class="cert-grid reveal">
+
+          <!-- Formação acadêmica -->
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <h3>Formação Acadêmica</h3>
+            <p style="color: var(--accent); font-weight: 600; margin-bottom: 2px;">MBA em Ciência de Dados</p>
+            <p style="color: var(--text-muted); font-size: 0.82rem; margin-bottom: 10px;">IGTI – 2021-2022</p>
+            <p style="color: var(--accent); font-weight: 600; margin-bottom: 2px;">Pós-graduação em Estatística Aplicada</p>
+            <p style="color: var(--text-muted); font-size: 0.82rem; margin-bottom: 10px;">Anhanguera (Uniderp) – 2021</p>
+            <p style="color: var(--accent); font-weight: 600; margin-bottom: 2px;">Graduação em Gestão de TI</p>
+            <p style="color: var(--text-muted); font-size: 0.82rem;">Universidade Paulista (UNIP) – 2020</p>
+          </div>
+
+          <!-- Certificações Microsoft & Databricks -->
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="7"/>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+              </svg>
+            </div>
+            <h3>Certificações</h3>
+            <ul class="cert-list">
+              <li>Microsoft Certified: Azure Data Fundamentals</li>
+              <li>Microsoft Certified: Azure Fundamentals</li>
+              <li>Databricks Lakehouse Fundamentals</li>
+              <li>Fundamentos de Power BI</li>
+              <li>Excel Avançado</li>
+            </ul>
+          </div>
+
+          <!-- Tecnologias e plataformas -->
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+            <h3>Plataformas & Domínio</h3>
+            <ul class="cert-list">
+              <li><strong>Cloud:</strong> Azure (Data Factory, Databricks, Synapse, Power Platform, Container Apps, Key Vault)</li>
+              <li><strong>IA & LLMs:</strong> Langchain, Langgraph, Langsmith, RAG, OpenAI, bancos vetoriais</li>
+              <li><strong>Blockchain:</strong> NFT, Ethereum, Hyperledger</li>
+              <li><strong>Idiomas:</strong> Português (nativo), Inglês (técnico)</li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== COFUNDADOR TECHHUB ========== -->
+    <!-- Adaptado para Oziel – destaque como cofundador, ênfase em IA -->
+    <section id="techhub" aria-labelledby="techhub-title" style="background: var(--bg-secondary);">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <!-- Badge de cofundador com ícone de estrela -->
+          <span class="section-label section-label--star">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="margin-right: 4px;">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+            Cofundador
+          </span>
+          <h2 class="section-title" id="techhub-title">
+            TechHub – <span class="highlight">Inovação em IA & Dados</span>
+          </h2>
+          <p class="section-subtitle">
+            Uma iniciativa que cofundei para acelerar a inovação em inteligência artificial
+            e engenharia de dados, conectando talentos e entregando soluções de alto impacto.
+          </p>
+        </div>
+
+        <div class="cards-grid reveal">
+
+          <article class="card card--cofounder">
+            <div class="card-icon" aria-hidden="true">
+              <!-- Ícone: cérebro (IA) -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2a4 4 0 0 1 4 4c0 2.5-2 3.5-2 6h-4c0-2.5-2-3.5-2-6a4 4 0 0 1 4-4z"/>
+                <path d="M8 16c0 1.5.5 3 2 4s3 1 4 0 2-2.5 2-4"/>
+                <line x1="12" y1="22" x2="12" y2="18"/>
+              </svg>
+            </div>
+            <h3>Engenharia de IA</h3>
+            <p>
+              Como cofundador do TechHub, lidero iniciativas de IA com foco em soluções
+              práticas: chatbots inteligentes, agentes autônomos, RAG e sistemas de
+              orquestração com LangGraph. Metodologia AI First para acelerar resultados.
+            </p>
+          </article>
+
+          <article class="card card--cofounder">
+            <div class="card-icon" aria-hidden="true">
+              <!-- Ícone: compartilhamento -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="5" r="3"/>
+                <circle cx="6" cy="12" r="3"/>
+                <circle cx="18" cy="19" r="3"/>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+              </svg>
+            </div>
+            <h3>Comunidade & Conhecimento</h3>
+            <p>
+              O TechHub é uma plataforma de compartilhamento de conhecimento em IA e
+              engenharia de dados, conectando profissionais e impulsionando projetos
+              reais de alto impacto. Acreditamos em AI First como motor de inovação.
+            </p>
+          </article>
+
+          <article class="card card--cofounder">
+            <div class="card-icon" aria-hidden="true">
+              <!-- Ícone: foguete -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+                <path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+                <path d="M9 12H4l.5-2.5M15 18v5l2.5-.5"/>
+              </svg>
+            </div>
+            <h3>MVPs & Outsourcing</h3>
+            <p>
+              No TechHub, aceleramos MVPs e oferecemos outsourcing de profissionais
+              de IA e dados. Nossa metodologia AI First reduz o time-to-market
+              em até 60%, com qualidade e custo acessível.
+            </p>
+          </article>
+
+        </div>
+
+        <div class="reveal" style="text-align: center; margin-top: 36px;">
+          <a href="https://techhub.ia.br" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            Conhecer o TechHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== CTA FINAL / CONTATO ========== -->
+    <!-- Adaptado para Oziel – contato direto, telefone e e-mail -->
+    <section id="contato" aria-labelledby="cta-title">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-label">Vamos conversar?</span>
+          <h2 class="section-title" id="cta-title">
+            Pronto para <span class="highlight">aplicar IA</span> no seu negócio?
+          </h2>
+          <p class="section-subtitle">
+            Se você busca um engenheiro de IA com experiência comprovada em soluções práticas,
+            ou quer conhecer o TechHub, entre em contato.
+          </p>
+        </div>
+
+        <!-- Links de contato (padrão .hero-buttons centralizado) -->
+        <div class="reveal contato-links">
+          <a href="mailto:ozielpereiraneves@hotmail.com" class="btn btn-primary" style="font-size: 1.05rem; padding: 16px 36px;">
+            <!-- Ícone e-mail -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+            ozielpereiraneves@hotmail.com
+          </a>
+          <a href="tel:+5541984168778" class="btn btn-outline" style="font-size: 1.05rem; padding: 16px 36px;">
+            <!-- Ícone telefone -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            (41) 98416-8778
+          </a>
+          <a href="https://www.linkedin.com/in/ozielneves/"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn btn-outline"
+             style="font-size: 1.05rem; padding: 16px 36px;">
+            <!-- Ícone LinkedIn -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <!-- Adaptado para Oziel – referência ao TechHub como cofundador -->
+  <footer role="contentinfo">
+    <div class="container">
+
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon" style="width: 32px; height: 32px; font-size: 0.85rem;">O</span>
+          Oziel Neves &mdash; <span style="color: var(--accent);">TechHub</span>
+        </div>
+
+        <ul class="footer-social">
+          <li>
+            <a href="mailto:ozielpereiraneves@hotmail.com"
+               aria-label="Enviar e-mail para Oziel Neves"
+               title="E-mail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/ozielneves/"
+               aria-label="LinkedIn Oziel Neves"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://techhub.ia.br"
+               aria-label="TechHub – Inovação em IA e Dados"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="TechHub">
+              <!-- Ícone: link externo -->
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Oziel Neves &mdash; Todos os direitos reservados.</p>
+        <p style="margin-top: 6px; font-size: 0.8rem;">
+          TechHub – Inovação em IA e Engenharia de Dados &bull; Oziel Neves, Cofundador
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- JavaScript externo (carregado ao final do body para performance – padrão techhub-site) -->
+  <script src="./js/main.js"></script>
+
+</body>
+</html>
